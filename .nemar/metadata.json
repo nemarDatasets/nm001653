@@ -1,9 +1,40 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "A High-Speed Brain-Computer Interface (BCI) Using Dry EEG Electrodes",
+  "description": "Derivative epoched EEG from 12 participants in a dry-electrode code-modulated visual evoked potential (c-VEP) spelling brain-computer interface study. The dataset contains 48 BrainVision recordings covering four acquisition conditions (one, two, and three epochs, and dynamic stopping). Epochs of 1.05 s were sampled at 600 Hz from 15 EEG channels. The data were converted from the original figshare deposit without additional filtering, resampling or rereferencing.",
+  "methods_description": "Participants performed a c-VEP spelling task with dry EEG electrodes in four acquisition blocks: single epoch, two epochs, three epochs and dynamic stopping. Already-epoched signals (630 samples per epoch at 600 Hz, 15 EEG channels) were converted to BrainVision format. The paper reports 50 Hz notch filtering and a 0.5-60 Hz bandpass during acquisition. Source float64 samples were stored as float32.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Martin Spüler": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+    },
+    {
+      "term": "dry electrodes"
+    },
+    {
+      "term": "c-VEP"
+    },
+    {
+      "term": "Evoked Potentials, Visual",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005074"
+    },
+    {
+      "term": "spelling"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.4640686.v1",
@@ -26,53 +57,22 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "A High-Speed Brain-Computer Interface (BCI) Using Dry EEG Electrodes",
-  "license": "CC-BY-4.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "756 MB (49 files)"
   ],
   "formats": [
     ".eeg",
     ".json",
+    ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "Derivative epoched EEG dataset from 12 participants using a dry-electrode code-modulated visual evoked potential (c-VEP) brain-computer interface for spelling. It comprises 48 BrainVision recordings across four acquisition conditions (one, two, three epochs, and dynamic stopping), with 15 EEG channels sampled at 600 Hz and 1.05-second epochs. The data were converted from a figshare deposit accompanying the original high-speed BCI study.",
-  "methods_description": "Already-epoched signals (630 samples per epoch, 600 Hz, 15 EEG channels) were acquired with dry electrodes during a c-VEP spelling task. The original paper reports 50 Hz notch filtering and a 0.5-60 Hz bandpass. Source float64 arrays were converted to float32 BrainVision files with no additional filtering, resampling, or rereferencing.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
-    },
-    {
-      "term": "dry electrodes"
-    },
-    {
-      "term": "code-modulated visual evoked potential"
-    },
-    {
-      "term": "c-VEP"
-    },
-    {
-      "term": "spelling"
-    },
-    {
-      "term": "Evoked Potentials, Visual",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005074"
-    }
-  ],
-  "source_hash": "d77c5ff0259602910f8686d7ba6fe302887ef0a24c6430ae4a70fdd8a1f803cb"
+  "source_hash": "ac978af8b3d8702e39aadb26c545f04a84cbd14ae0e463558c365d6510ced9a1"
 }
