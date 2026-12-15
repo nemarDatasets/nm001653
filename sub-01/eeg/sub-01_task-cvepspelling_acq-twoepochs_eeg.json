@@ -1,0 +1,17 @@
+{
+  "SamplingFrequency": 600,
+  "PowerLineFrequency": "n/a",
+  "EEGReference": "Oz",
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 403.2,
+  "EEGChannelCount": 15,
+  "EOGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "TaskName": "c-VEP spelling",
+  "EEGGround": "right mastoid",
+  "RecordingType": "epoched",
+  "EpochLength": 1.05
+}

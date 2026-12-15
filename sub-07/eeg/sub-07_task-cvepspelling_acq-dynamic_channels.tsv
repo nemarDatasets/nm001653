@@ -1,0 +1,16 @@
+name	type	units	sampling_frequency	status
+PO3	EEG	n/a	600	good
+FZ	EEG	n/a	600	good
+PO4	EEG	n/a	600	good
+T7	EEG	n/a	600	good
+C3	EEG	n/a	600	good
+CZ	EEG	n/a	600	good
+CPZ1	EEG	n/a	600	good
+T8	EEG	n/a	600	good
+CP?	EEG	n/a	600	good
+CPZ2	EEG	n/a	600	good
+CP4	EEG	n/a	600	good
+POZ	EEG	n/a	600	good
+O1	EEG	n/a	600	good
+PZ	EEG	n/a	600	good
+O2	EEG	n/a	600	good

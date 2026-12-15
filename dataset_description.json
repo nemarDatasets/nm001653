@@ -1,0 +1,30 @@
+{
+  "Name": "A High-Speed Brain-Computer Interface (BCI) Using Dry EEG Electrodes",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "Version": "1.0.0",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Martin Spüler"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.6084/m9.figshare.4640686.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.4640686.v1",
+      "Version": "1"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "NEMAR archive conversion",
+      "Version": "1.0.0",
+      "Description": "Conversion of source arrays to BrainVision; no additional filtering, rereferencing, or resampling."
+    }
+  ],
+  "EthicsApprovals": [
+    "The study was approved by the local ethics committee of the Medical Faculty at the University of Tübingen and written consent was obtained from all participants."
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1371/journal.pone.0172400"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "trial_type": {
+    "Description": "Source acquisition condition: singleepoch, twoepochs, threeepochs, or dynamic stopping."
+  },
+  "target_code": {
+    "Description": "Source data_y class code for the attended letter among 32 targets; no character mapping inferred."
+  },
+  "source_trial": {
+    "Description": "Within-block trial number from data_trial."
+  },
+  "training": {
+    "Description": "Source data_train flag.",
+    "Levels": {
+      "0": "testing",
+      "1": "training"
+    }
+  }
+}
